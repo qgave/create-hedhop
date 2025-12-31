@@ -1,0 +1,44 @@
+{
+    "name": "create-hedhop",
+    "version": "1.0.0",
+    "description": "Scaffolding tool for Hedhop projects",
+    "author": "qgave",
+    "license": "MIT",
+    "keywords": [
+        "hedhop",
+        "cli",
+        "scaffold",
+        "create",
+        "vite",
+        "react"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/qgave/create-hedhop"
+    },
+    "type": "module",
+    "bin": {
+        "create-hedhop": "dist/index.js"
+    },
+    "files": [
+        "dist",
+        "templates"
+    ],
+    "scripts": {
+        "build": "tsup",
+        "dev": "tsup --watch",
+        "start": "node dist/index.js"
+    },
+    "dependencies": {
+        "prompts": "^2.4.2",
+        "kolorist": "^1.8.0",
+        "fs-extra": "^11.2.0"
+    },
+    "devDependencies": {
+        "tsup": "^8.0.0",
+        "typescript": "^5.0.0",
+        "@types/node": "^20.0.0",
+        "@types/prompts": "^2.4.0",
+        "@types/fs-extra": "^11.0.0"
+    }
+}
