@@ -1,11 +1,8 @@
-import type { HedhopConfig } from 'hedhop';
+import { defineConfig } from 'hedhop';
 
-const config: HedhopConfig = {
+export default defineConfig({
     debug: false,
-    hmr: true,
     routing: {
         trailingSlash: false,
     },
-};
-
-export default config;
+});

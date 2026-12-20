@@ -3,21 +3,29 @@
     "version": "0.0.0",
     "private": true,
     "type": "module",
+    "engines": {
+        "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
+    },
     "scripts": {
-        "dev": "vite",
+        "dev": "hedhop dev",
         "build": "hedhop build",
-        "start": "hedhop start"
+        "start": "hedhop start",
+        "preview": "hedhop preview",
+        "check": "hedhop check"
     },
     "dependencies": {
-        "react": "^19.0.0",
-        "react-dom": "^19.0.0",
-        "hedhop": "^1.0.0"
+        "hedhop": "^2.0.0",
+        "react": "~19.3.1",
+        "react-dom": "~19.3.1",
+        "react-server-dom-webpack": "~19.3.1"
     },
     "devDependencies": {
-        "vite": "^6.0.0",
-        "@vitejs/plugin-react-swc": "^3.5.0",
-        "@types/react": "^19.0.0",
-        "@types/react-dom": "^19.0.0",
-        "typescript": "^5.0.0"
+        "@types/node": "^25.0.3",
+        "@types/react": "^19.3.3",
+        "@types/react-dom": "^19.3.0",
+        "@vitejs/plugin-react": "^6.3.1",
+        "@vitejs/plugin-rsc": "~0.5.41",
+        "typescript": "^5.9.3",
+        "vite": "^8.4.4"
     }
 }
